@@ -60,7 +60,7 @@ python src/01\_explore\_raw.py
 
 &#x20;     event counts T0 = 45, T1 = 23, T2 = 22)
 
-\- \[ ] Filtering and re-referencing
+\- \[x] Filtering and re-referencing
 
 \- \[ ] Bad-channel detection and ICA artifact removal
 
